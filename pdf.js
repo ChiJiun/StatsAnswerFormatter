@@ -34,7 +34,11 @@ const pdfMapping = {
   "5.3-MEAN-Test 1": "questions/5.3-MEAN-Test 1.pdf",
   "SOCS_Comparison_Fulfillment_Test": "questions/SOCS_Comparison_Fulfillment_Test.pdf",
   "6.4-CI for p-Practice A-Round 1": "questions/6.4-CI for p-Practice A-Round 1.pdf",
-  "6.4-CI for p-Practice A-Round 2": "questions/6.4-CI for p-Practice A-Round 2.pdf"
+  "6.4-CI for p-Practice A-Round 2": "questions/6.4-CI for p-Practice A-Round 2.pdf",
+  "6.4-CI for p-Practice B-Round 1": "questions/6.4-CI for p-Practice B-Round 1.pdf",
+  "6.4-CI for p-Practice B-Round 2": "questions/6.4-CI for p-Practice B-Round 2.pdf",
+  "6.3-CI for mu-Practice A-Round 1": "questions/6.3-CI for mu-Practice A-Round 1.pdf",
+  "6.3-CI for mu-Practice A-Round 2": "questions/6.3-CI for mu-Practice A-Round 2.pdf"
 };
 
 // 把需要隱藏下載鍵並加上遮罩的「題目名稱」寫在這裡
