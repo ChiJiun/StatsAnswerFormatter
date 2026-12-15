@@ -40,7 +40,9 @@ const pdfMapping = {
   "6.3-CI for mu-Practice A-Round 1": "questions/6.3-CI for mu-Practice A-Round 1.pdf",
   "6.3-CI for mu-Practice A-Round 2": "questions/6.3-CI for mu-Practice A-Round 2.pdf",
   "6.4-PROP-Test1-Version A": "questions/6.4-PROP-Test1-Version A.pdf",
-  "6.4-PROP-Test1-Version B": "questions/6.4-PROP-Test1-Version B.pdf"
+  "6.4-PROP-Test1-Version B": "questions/6.4-PROP-Test1-Version B.pdf",
+  "6.3-CI for mu-Practice B-Round 1": "questions/6.3-CI for mu-Practice B-Round 1.pdf",
+  "6.3-CI for mu-Practice B-Round 2": "questions/6.3-CI for mu-Practice B-Round 2.pdf"
 };
 
 // 把需要隱藏下載鍵並加上遮罩的「題目名稱」寫在這裡
